@@ -17,3 +17,5 @@ Syntax error in  /Users/mhucka/system/lib/python3.5/site-packages/jinja2/asyncsu
 ```
 
 This appears to be due to some version incompatibility; I don't know which Python and Jinja versions it involves, but it can be ignored.  As far as I can tell, the resulting application runs fine without any errors due to this. 
+
+The result of the `make` run will be a Mac application bundle (`Holdit.app`) left in the `dist` subdirectory. This can be executed normally (e.g., by double-clicking it in the Finder, or by doing `open dist/Holdit.app` in a command line terminal).
