@@ -1,3 +1,5 @@
 Here are some miscellaneous notes about _Holdit!_
 
-[Building the application](https://github.com/caltechlibrary/holdit/wiki/How-to-build-the-self-contained-Holdit!-application)
+* [Building the application](https://github.com/caltechlibrary/holdit/wiki/How-to-build-the-self-contained-Holdit!-application)
+* [Building the installer for Windows]()
+
