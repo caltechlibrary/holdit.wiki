@@ -9,3 +9,11 @@ The _Holdit!_ source code directory contains a simple Makefile to run the proces
 make
 ```
 
+During the run of PyInstaller, you may get an error involving Jinja2 that looks like this:
+
+```csh
+Syntax error in  /Users/mhucka/system/lib/python3.5/site-packages/jinja2/asyncsupport.py
+("'yield' inside async function", ('/Users/mhucka/system/lib/python3.5/site-packages/jinja2/asyncsupport.py', 35, 12, '            yield event\n'))
+```
+
+This appears to be due to some version incompatibility; I don't know which Python and Jinja versions it involves, but it can be ignored.  As far as I can tell, the resulting application runs fine without any errors due to this. 
