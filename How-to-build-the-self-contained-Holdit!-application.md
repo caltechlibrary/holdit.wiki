@@ -23,7 +23,9 @@ The result of the `make` run will be a Mac application bundle (`HoldIt.app`) lef
 Building on Windows
 -------------------
 
-To build the application on Windows, you can use the simple script called `make.bat` and located at the level of the _Hold It!_ source directory.  From a command shell, you can simply change directories to the _Hold It!_ source directory and then run the script from the shell:
+Before building the application on Windows, a build must be run on a Mac or Linux machine because only the Mac/Linux build process is set up to generate the files `ABOUT.html` and `holdit/data/help.html`.  (This is not due to inherent limitations of Windows; I simply didn't spend the time figuring out how to get the necessary tools running on Windows in order to make the generation of those files something that the Windows `make.bat` could do.)
+
+Next, to build the application on Windows, you can use the simple script called `make.bat` and located at the level of the _Hold It!_ source directory.  From a command shell, you can simply change directories to the _Hold It!_ source directory and then run the script from the shell:
 
 ```
 make
